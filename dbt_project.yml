@@ -1,0 +1,31 @@
+name: my_dbt_project
+version: 1.0.0
+
+profile: snowflake_profile
+
+model-paths:
+  - models
+analysis-paths:
+  - analyses
+test-paths:
+  - tests
+seed-paths:
+  - seeds
+macro-paths:
+  - macros
+snapshot-paths:
+  - snapshots
+
+clean-targets:
+  - target
+  - dbt_packages
+
+models:
+  my_dbt_project:
+    staging:
+      +materialized: view       # staging models as views
+    
+    latest_shipped_order:
+      +materialized: table      # latest_shipped_order model as table
+    seed_test:
+      +materialized: table      # seed_test model as table

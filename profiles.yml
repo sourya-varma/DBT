@@ -1,0 +1,13 @@
+snowflake_profile:
+  target: dev
+  outputs:
+    dev:
+      type: snowflake
+      account: HESMBZL-MYC45123
+      user: sourya
+      password: Dataengineer@007
+      role: ACCOUNTADMIN
+      database: MY_DBT
+      warehouse: compute_wh
+      schema: raw
+      threads: 4
